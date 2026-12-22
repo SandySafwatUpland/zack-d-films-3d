@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#111a2b" />
+    <title>The Last Lantern</title>
+    <script>
+      window.ready = false;
+      if (new URLSearchParams(location.search).get('render') === '1') document.documentElement.classList.add('render-mode');
+    </script>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="player">
+      <header class="masthead">
+        <div><span class="eyebrow">A LITTLE STORY ABOUT LIGHT</span><h1>The Last Lantern</h1></div>
+        <span class="duration">AN ORIGINAL FIVE-MINUTE TALE</span>
+      </header>
+      <div class="frame"><canvas id="story" width="1280" height="720" aria-label="The Last Lantern animated story"></canvas></div>
+      <div class="controls">
+        <button id="play" type="button" aria-label="Pause">❚❚</button>
+        <span id="current">0:00</span>
+        <input id="seek" type="range" min="0" max="300" step="0.01" value="0" aria-label="Story time" />
+        <span>5:00</span>
+      </div>
+      <p class="hint">A quiet journey, best watched with a little patience. Drag the timeline to explore.</p>
+    </main>
+    <script src="./node_modules/babylonjs/babylon.js"></script>
+    <script type="module" src="./story.js"></script>
+  </body>
+</html>
