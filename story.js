@@ -175,7 +175,7 @@ function makeForest() {
   const path = put(s.scene, box(40, .025, 2.8, mat(0x777362)), 0, .015, 1);
   path.rotation.y = -.08;
   for (let i = 0; i < 38; i++) {
-    const x = -20 + rand(i + 31) * 40, z = i % 2 ? -3 - rand(i + 3) * 12 : 4 + rand(i + 7) * 10;
+    const x = -20 + rand(i + 31) * 40, z = -3 - rand(i + 3) * 12;
     tree(s.scene, x, z, .8 + rand(i + 99) * 1.5, i % 3 ? 0x284746 : 0x355450);
   }
   for (let i = 0; i < 24; i++) put(s.scene, sphere(.1 + rand(i) * .18, mat(0x9b9a78), 1.4, .45, 1), -17 + rand(i + 40) * 34, .1, -2 + rand(i + 70) * 6);
