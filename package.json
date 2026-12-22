@@ -1,0 +1,17 @@
+{
+  "name": "zack-d-films-3d",
+  "version": "1.0.0",
+  "description": "5-minute 3D animated fantasy story using Python, Three.js, and Babylon.js",
+  "scripts": {
+    "preview": "python3 -m http.server 8000 --bind 127.0.0.1",
+    "render": "python3 render.py"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "babylonjs": "9.40.0",
+    "playwright": "1.66.1",
+    "three": "0.188.0"
+  }
+}
