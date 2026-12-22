@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "description": "5-minute 3D animated fantasy story using Python, Three.js, and Babylon.js",
   "scripts": {
-    "preview": "python3 -m http.server 8000",
+    "preview": "python3 -m http.server 8000 --bind 127.0.0.1",
     "render": "python3 render.py"
   },
   "keywords": [],
